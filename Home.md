@@ -15,6 +15,12 @@ Sample text.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+#Table of Contents
+
+1. [My topic Title](#My-Topic-Title)
+
+2. [My topic subtitle](#My-topic-subtitle)
+
 
 
 
