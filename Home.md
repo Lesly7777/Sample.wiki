@@ -1,9 +1,16 @@
+#Table of Contents
+
+1. [My topic Title](#My-Topic-Title)
+
+2. [My topic subtitle](##heading-2-example)
+
+
 # Heading 1
 
 Sample text.
 
 
-## Heading 2
+## Heading 2 Example
 
 ### Heading 3
 
@@ -13,13 +20,8 @@ Sample text.
 
 | col1 | col2 | col3 |
 --- | --- | ---
-| col1 text | col2 text | col3 text |
+| Text1 | Text2 | Text3 |
 
-#Table of Contents
-
-1. [My topic Title](#My-Topic-Title)
-
-2. [My topic subtitle](#My-topic-subtitle)
 
 
 
