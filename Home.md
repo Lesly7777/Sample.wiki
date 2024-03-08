@@ -2,7 +2,7 @@
 
 1. [My topic Title](#My-Topic-Title)
 
-2. [My topic subtitle](##heading-2-example)
+2. [My topic subtitle](##welcome-to-the-sample-wiki)
 
 
 # Heading 1
@@ -10,7 +10,14 @@
 Sample text.
 
 
-## Heading 2 Example
+## Welcome to the Sample wiki!
+
+
+Welcome to the Sample wiki!
+
+[lesly.gastelum7@gmail.com](mailto:lesly.gastelum7@gmail.com)
+
+
 
 ### Heading 3
 
@@ -27,8 +34,4 @@ Sample text.
 
 
 
-
-Welcome to the Sample wiki!
-
-[lesly.gastelum7@gmail.com](mailto:lesly.gastelum7@gmail.com)
 
