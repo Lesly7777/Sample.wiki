@@ -11,6 +11,10 @@ Sample text.
 
 
 
+| col1 | col2 | col3 |
+--- | --- | ---
+| Text1 | Text2 | Text3 |
+
 
 
 
@@ -38,10 +42,6 @@ Welcome to the Sample wiki!
 #### Heading 4
 
 ##### Heading 5
-
-| col1 | col2 | col3 |
---- | --- | ---
-| Text1 | Text2 | Text3 |
 
 
 
