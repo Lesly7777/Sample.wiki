@@ -2,7 +2,7 @@
 
 1. [My topic Title](#My-Topic-Title)
 
-2. [My topic subtitle](##welcome-to-the-sample-wiki)
+2. [My topic subtitle](#welcome-to-the-sample-wiki)
 
 
 # Heading 1
