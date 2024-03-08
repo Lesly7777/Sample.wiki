@@ -13,13 +13,15 @@ Sample text.
 --- | --- | ---
 | Text1 | Text2 | Text3 |
 
-![](https://github.com/Lesly7777/Sample/blob/main/oops.gif)
-
 <div align="left">
-       <a href="https://www.youtube.com/watch?v=GCWl50HQZIM&list=RDGCWl50HQZIM&start_radio=1">
-            <img src="https://www.youtube.com/watch?v=GCWl50HQZIM&list=RDGCWl50HQZIM&start_radio=1/0.jpg" style="width:100%;">
+       <a href="https://www.youtube.com/watch?v=GCWl50HQZIM">
+            <img src="https://img.youtube.com/vi/GCWl50HQZIM/0.jpg" style="width:100%;">
        </a>
 </div>
+
+
+![](https://github.com/Lesly7777/Sample/blob/main/oops.gif)
+
 
 
 
